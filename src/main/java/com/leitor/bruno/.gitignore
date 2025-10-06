@@ -1,0 +1,19 @@
+# Java
+*.class
+*.jar
+*.war
+*.iml
+
+# IDEs
+/.idea/
+/.vscode/
+
+# Maven / Gradle
+/target/
+/build/
+
+# Spring Boot
+*.log
+
+# Configurações sensíveis
+/application.properties
